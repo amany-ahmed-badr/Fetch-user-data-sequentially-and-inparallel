@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parallel vs Sequential</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top-nav">
+      <div class="search-area">
+        <input type="number" id="user-id" value="1" min="1" max="10" />
+        <button id="seq-btn">Sequential</button>
+        <button id="par-btn">Parallel</button>
+      </div>
+      <div id="timer" class="time-label">Ready...</div>
+    </header>
+
+    <div class="wrapper">
+      <div id="user-data" class="grid-layout"></div>
+      <div id="posts-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

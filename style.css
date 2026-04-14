@@ -1,0 +1,101 @@
+:root {
+    --bg-color: #6d6d6d;
+    --card-dark: #1e1e1e;
+    --text-white: #ffffff;
+    --accent: #00e5e5;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-white);
+}
+
+.top-nav {
+    background-color: #222222;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #444;
+}
+
+.time-label {
+    margin-top: 12px;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.search-area input {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    width: 80px;
+    outline: none;
+}
+
+.search-area button {
+    padding: 10px 20px;
+    margin-left: 8px;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.search-area button:hover {
+    background-color: #444;
+}
+
+.wrapper {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.info-box {
+    background-color: #ffffff;
+    color: #333;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.info-box span {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #008b8b;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.post-card {
+    background-color: var(--card-dark);
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #333;
+}
+
+.post-card h2 {
+    margin: 0 0 12px 0;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.post-card p {
+    color: #bbbbbb;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
